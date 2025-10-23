@@ -1,4 +1,4 @@
-# CheckForGraphicCard
+# Check For Nvidia GPU and CUDA
 
 Small cross-check utility that detects whether the current Windows machine has an NVIDIA GPU and whether CUDA is available.
 
